@@ -33,6 +33,9 @@
 - **Windows-Safe Audio Cache:** Maps variant cache keys containing `:` (`:play`, `:atmos`, `:atmos-play`) through `AudioCache.fileName()` to valid Windows filenames.
 - **Headless &amp; Demo Modes:** Run as a console-only server (`--headless`) or test locally without accounts or Python (`--demo`).
 
+> [!NOTE]
+> **BitChord Desktop (PC) Status:** Integration with the PC version of **BitChord** is currently not working due to an issue on BitChord's side.
+
 ### 📋 Prerequisites
 - **Windows 10 / 11 (x64)**
 - **JDK 17+** (`JAVA_HOME`, `PATH`, or Android Studio's bundled JBR — auto-detected by `Qtide.cmd`)
@@ -87,6 +90,9 @@ Or build and test manually with Gradle:
 - **CPython 3.13 Alt Süreç Köprüsü:** **Hiro** (Appel Music) ve **Amazin Music** Python köprülerini stdio JSON köprüsü ile çalıştırır; tek tıkla sanal ortam kurulumu (`--python-setup` veya *Ayarlar → Python çalışma zamanı*) sunar.
 - **Windows Uyumlu Ses Önbelleği:** `:` içeren önbellek anahtarlarını (`:play`, `:atmos`, `:atmos-play`) `AudioCache.fileName()` üzerinden güvenli Windows dosya adlarına dönüştürür.
 - **Başsız (Headless) &amp; Demo Modları:** Arayüzsüz yalnızca sunucu olarak çalıştırılabilir (`--headless`) veya hesap/Python olmadan test edilebilir (`--demo`).
+
+> [!NOTE]
+> **BitChord PC Sürümü Hakkında:** **BitChord**'un PC (masaüstü) sürümüyle bağlantı şu anda BitChord kaynaklı bir sorun nedeniyle aktif olarak çalışmamaktadır.
 
 ### 📋 Gereksinimler
 - **Windows 10 / 11 (x64)**
@@ -156,6 +162,11 @@ Qtide_Desktop/
 ├── LICENSE                              # GNU Affero General Public License v3.0 (AGPL-3.0)
 └── README.md
 ```
+
+## 🙌 İlham Kaynağı / Inspired By
+
+Bu proje [ggottes/qtide](https://github.com/ggottes/qtide) projesinden ilham alınarak Windows masaüstü ortamı için geliştirilmiştir.  
+*(Inspired by [ggottes/qtide](https://github.com/ggottes/qtide), built as a standalone Windows desktop application.)*
 
 ## ⚠️ Yasal Uyarı / Disclaimer
 
